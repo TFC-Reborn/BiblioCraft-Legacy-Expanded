@@ -5,9 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:smooth_stone_slab"
-            ]
+            "tag": "forge:smooth_stone_slab"
           }
         ]
       },

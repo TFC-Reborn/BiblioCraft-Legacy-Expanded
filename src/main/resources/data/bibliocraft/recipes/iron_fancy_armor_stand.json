@@ -6,7 +6,7 @@
       "tag": "forge:ingots/iron"
     },
     "S": {
-      "item": "minecraft:smooth_stone_slab"
+      "tag": "forge:smooth_stone_slab"
     }
   },
   "pattern": [

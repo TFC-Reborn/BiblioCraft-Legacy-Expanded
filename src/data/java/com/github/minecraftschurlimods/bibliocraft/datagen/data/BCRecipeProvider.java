@@ -15,6 +15,7 @@ import com.github.minecraftschurlimods.bibliocraft.content.swordpedestal.SwordPe
 import com.github.minecraftschurlimods.bibliocraft.init.BCItems;
 import com.github.minecraftschurlimods.bibliocraft.init.BCRecipes;
 import com.github.minecraftschurlimods.bibliocraft.init.BCTags;
+import com.github.minecraftschurlimods.bibliocraft.recipe.NBTShapedRecipeBuilder;
 import com.github.minecraftschurlimods.bibliocraft.util.BCUtil;
 import net.dries007.tfc.common.items.TFCItems;
 import net.minecraft.core.HolderLookup;
@@ -51,13 +52,13 @@ public final class BCRecipeProvider extends RecipeProvider {
             String name = color.getSerializedName();
             ItemStack swordPedestal = new ItemStack(BCItems.SWORD_PEDESTAL.get());
             SwordPedestalBlock.DyedColor.putOnStack(swordPedestal, new SwordPedestalBlock.DyedColor(color.getTextColor(), true));
-            ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, swordPedestal.getItem())
+            NBTShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, swordPedestal)
                     .pattern(" S ")
                     .pattern("SWS")
-                    .define('S', Items.SMOOTH_STONE_SLAB)
+                    .define('S', TagKey.create(Registries.ITEM, BCUtil.modLoc("forge", "smooth_stone_slab")))
                     .define('W', BuiltInRegistries.ITEM.get(BCUtil.mcLoc(name + "_wool")))
                     .group("bibliocraft:sword_pedestal")
-                    .unlockedBy("has_smooth_stone_slab", has(Items.SMOOTH_STONE_SLAB))
+                    .unlockedBy("has_smooth_stone_slab", has(TagKey.create(Registries.ITEM, BCUtil.modLoc("forge", "smooth_stone_slab"))))
                     .save(output, BCUtil.bcLoc("color/" + name + "/sword_pedestal"));
             ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, BCItems.FANCY_GOLD_LAMP.get(color))
                     .requires(BCItems.GOLD_LAMP_ARM.get())
@@ -290,8 +291,8 @@ public final class BCRecipeProvider extends RecipeProvider {
                 .pattern(" I ")
                 .pattern("SSS")
                 .define('I', Tags.Items.INGOTS_IRON)
-                .define('S', Items.SMOOTH_STONE_SLAB)
-                .unlockedBy("has_smooth_stone_slab", has(Items.SMOOTH_STONE_SLAB))
+                .define('S', TagKey.create(Registries.ITEM, BCUtil.modLoc("forge", "smooth_stone_slab")))
+                .unlockedBy("has_smooth_stone_slab", has(TagKey.create(Registries.ITEM, BCUtil.modLoc("forge", "smooth_stone_slab"))))
                 .save(output);
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, BCItems.GOLD_CHAIN.get())
                 .pattern("N")

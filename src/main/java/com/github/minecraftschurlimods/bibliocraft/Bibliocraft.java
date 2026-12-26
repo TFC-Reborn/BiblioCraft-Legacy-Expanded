@@ -2,6 +2,7 @@ package com.github.minecraftschurlimods.bibliocraft;
 
 import com.github.minecraftschurlimods.bibliocraft.api.BibliocraftApi;
 import com.github.minecraftschurlimods.bibliocraft.apiimpl.BibliocraftWoodTypeRegistryImpl;
+import com.github.minecraftschurlimods.bibliocraft.init.BCRecipeSerializers;
 import com.github.minecraftschurlimods.bibliocraft.init.BCRegistries;
 import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
@@ -15,6 +16,7 @@ public final class Bibliocraft
     {
         ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, BCConfig.CLIENT_SPEC);
         var bus = FMLJavaModLoadingContext.get().getModEventBus();
+        BCRecipeSerializers.RECIPE_SERIALIZERS.register(bus);
         BCEventHandler.init(bus);
         ((BibliocraftWoodTypeRegistryImpl) BibliocraftApi.getWoodTypeRegistry()).register();
         BCRegistries.init(bus);
