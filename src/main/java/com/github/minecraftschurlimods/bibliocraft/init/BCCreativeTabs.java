@@ -40,6 +40,12 @@ public interface BCCreativeTabs
                         addToTab(output, BCItems.FANCY_GOLD_LAMP.values());
                         output.accept(BCItems.CLEAR_FANCY_IRON_LAMP.get());
                         addToTab(output, BCItems.FANCY_IRON_LAMP.values());
+                        output.accept(BCItems.CLEAR_FANCY_ROSE_GOLD_LAMP.get());
+                        addToTab(output, BCItems.FANCY_ROSE_GOLD_LAMP.values());
+                        output.accept(BCItems.CLEAR_FANCY_STERLING_SILVER_LAMP.get());
+                        addToTab(output, BCItems.FANCY_STERLING_SILVER_LAMP.values());
+                        output.accept(BCItems.CLEAR_FANCY_BRASS_LAMP.get());
+                        addToTab(output, BCItems.FANCY_BRASS_LAMP.values());
                         output.accept(BCItems.CLEAR_FANCY_GOLD_LANTERN.get());
                         addToTab(output, BCItems.FANCY_GOLD_LANTERN.values());
                         if (CompatUtil.hasSoulCandles())
@@ -52,6 +58,12 @@ public interface BCCreativeTabs
                         {
                             output.accept(BCItems.SOUL_FANCY_IRON_LANTERN.get());
                         }
+                        output.accept(BCItems.CLEAR_FANCY_ROSE_GOLD_LANTERN.get());
+                        addToTab(output, BCItems.FANCY_ROSE_GOLD_LANTERN.values());
+                        output.accept(BCItems.CLEAR_FANCY_STERLING_SILVER_LANTERN.get());
+                        addToTab(output, BCItems.FANCY_STERLING_SILVER_LANTERN.values());
+                        output.accept(BCItems.CLEAR_FANCY_BRASS_LANTERN.get());
+                        addToTab(output, BCItems.FANCY_BRASS_LANTERN.values());
                         output.accept(BCItems.CLEAR_TYPEWRITER.get());
                         addToTab(output, BCItems.TYPEWRITER.values());
                         output.accept(BCItems.CLIPBOARD.get());
@@ -79,6 +91,16 @@ public interface BCCreativeTabs
                         output.accept(BCItems.STOCKROOM_CATALOG.get());
                         output.accept(BCItems.TAPE_MEASURE.get());
                         output.accept(BCItems.TAPE_REEL.get());
+                        output.accept(BCItems.GOLD_LAMP_ARM.get());
+                        output.accept(BCItems.IRON_LAMP_ARM.get());
+                        output.accept(BCItems.ROSE_GOLD_LAMP_ARM.get());
+                        output.accept(BCItems.STERLING_SILVER_LAMP_ARM.get());
+                        output.accept(BCItems.BRASS_LAMP_ARM.get());
+                        output.accept(BCItems.GOLD_LANTERN_CORE.get());
+                        output.accept(BCItems.IRON_LANTERN_CORE.get());
+                        output.accept(BCItems.ROSE_GOLD_LANTERN_CORE.get());
+                        output.accept(BCItems.STERLING_SILVER_LANTERN_CORE.get());
+                        output.accept(BCItems.BRASS_LANTERN_CORE.get());
                     }).build());
 
     /**

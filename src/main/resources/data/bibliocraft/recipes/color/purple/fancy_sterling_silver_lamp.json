@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "bibliocraft:fancy_lamp",
+  "ingredients": [
+    {
+      "item": "bibliocraft:sterling_silver_lamp_arm"
+    },
+    {
+      "item": "minecraft:glowstone"
+    },
+    {
+      "tag": "c:dyed/purple"
+    }
+  ],
+  "result": {
+    "item": "bibliocraft:purple_fancy_sterling_silver_lamp"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "bibliocraft:fancy_lantern",
+  "ingredients": [
+    {
+      "item": "bibliocraft:rose_gold_lantern_core"
+    },
+    {
+      "item": "minecraft:purple_candle"
+    },
+    {
+      "item": "tfc:lamp_glass"
+    }
+  ],
+  "result": {
+    "item": "bibliocraft:purple_fancy_rose_gold_lantern"
+  }
+}

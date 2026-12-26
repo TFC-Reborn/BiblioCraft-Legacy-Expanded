@@ -32,16 +32,28 @@ public final class BCLootTableProvider extends LootTableProvider {
             // @formatter:off
             add(BCBlocks.CLEAR_FANCY_GOLD_LAMP.get(),    DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_GOLD_LAMP.get()));
             add(BCBlocks.CLEAR_FANCY_IRON_LAMP.get(),    DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_IRON_LAMP.get()));
+            add(BCBlocks.CLEAR_FANCY_ROSE_GOLD_LAMP.get(),    DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_ROSE_GOLD_LAMP.get()));
+            add(BCBlocks.CLEAR_FANCY_STERLING_SILVER_LAMP.get(),    DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_STERLING_SILVER_LAMP.get()));
+            add(BCBlocks.CLEAR_FANCY_BRASS_LAMP.get(),    DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_BRASS_LAMP.get()));
             add(BCBlocks.CLEAR_FANCY_GOLD_LANTERN.get(), DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_GOLD_LANTERN.get()));
             add(BCBlocks.CLEAR_FANCY_IRON_LANTERN.get(), DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_IRON_LANTERN.get()));
+            add(BCBlocks.CLEAR_FANCY_ROSE_GOLD_LANTERN.get(), DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_ROSE_GOLD_LANTERN.get()));
+            add(BCBlocks.CLEAR_FANCY_STERLING_SILVER_LANTERN.get(), DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_STERLING_SILVER_LANTERN.get()));
+            add(BCBlocks.CLEAR_FANCY_BRASS_LANTERN.get(), DatagenUtil.createDefaultTable(BCBlocks.CLEAR_FANCY_BRASS_LANTERN.get()));
             add(BCBlocks.SOUL_FANCY_GOLD_LANTERN.get(),  DatagenUtil.createDefaultTable(BCBlocks.SOUL_FANCY_GOLD_LANTERN.get()));
             add(BCBlocks.SOUL_FANCY_IRON_LANTERN.get(),  DatagenUtil.createDefaultTable(BCBlocks.SOUL_FANCY_IRON_LANTERN.get()));
             add(BCBlocks.CLEAR_TYPEWRITER.get(),         DatagenUtil.createDefaultTable(BCBlocks.CLEAR_TYPEWRITER.get()));
             for (DyeColor color : DyeColor.values()) {
                 add(BCBlocks.FANCY_GOLD_LAMP.get(color),    DatagenUtil.createDefaultTable(BCBlocks.FANCY_GOLD_LAMP.get(color)));
                 add(BCBlocks.FANCY_IRON_LAMP.get(color),    DatagenUtil.createDefaultTable(BCBlocks.FANCY_IRON_LAMP.get(color)));
+                add(BCBlocks.FANCY_ROSE_GOLD_LAMP.get(color),    DatagenUtil.createDefaultTable(BCBlocks.FANCY_ROSE_GOLD_LAMP.get(color)));
+                add(BCBlocks.FANCY_STERLING_SILVER_LAMP.get(color),    DatagenUtil.createDefaultTable(BCBlocks.FANCY_STERLING_SILVER_LAMP.get(color)));
+                add(BCBlocks.FANCY_BRASS_LAMP.get(color),    DatagenUtil.createDefaultTable(BCBlocks.FANCY_BRASS_LAMP.get(color)));
                 add(BCBlocks.FANCY_GOLD_LANTERN.get(color), DatagenUtil.createDefaultTable(BCBlocks.FANCY_GOLD_LANTERN.get(color)));
                 add(BCBlocks.FANCY_IRON_LANTERN.get(color), DatagenUtil.createDefaultTable(BCBlocks.FANCY_IRON_LANTERN.get(color)));
+                add(BCBlocks.FANCY_ROSE_GOLD_LANTERN.get(color), DatagenUtil.createDefaultTable(BCBlocks.FANCY_ROSE_GOLD_LANTERN.get(color)));
+                add(BCBlocks.FANCY_STERLING_SILVER_LANTERN.get(color), DatagenUtil.createDefaultTable(BCBlocks.FANCY_STERLING_SILVER_LANTERN.get(color)));
+                add(BCBlocks.FANCY_BRASS_LANTERN.get(color), DatagenUtil.createDefaultTable(BCBlocks.FANCY_BRASS_LANTERN.get(color)));
                 add(BCBlocks.TYPEWRITER.get(color),         DatagenUtil.createDefaultTable(BCBlocks.TYPEWRITER.get(color)));
             }
             add(BCBlocks.CLIPBOARD.get(),              DatagenUtil.createClipboardLootTable(BCBlocks.CLIPBOARD.get()));

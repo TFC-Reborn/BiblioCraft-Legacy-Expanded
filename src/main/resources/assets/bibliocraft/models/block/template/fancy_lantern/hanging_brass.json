@@ -1,0 +1,7 @@
+{
+  "parent": "bibliocraft:block/template/fancy_lantern/hanging",
+  "textures": {
+    "metal": "tfc:block/metal/block/brass",
+    "chain": "minecraft:block/chain"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "bibliocraft:fancy_lamp",
+  "ingredients": [
+    {
+      "item": "bibliocraft:rose_gold_lamp_arm"
+    },
+    {
+      "item": "minecraft:glowstone"
+    },
+    {
+      "tag": "forge:glass"
+    }
+  ],
+  "result": {
+    "item": "bibliocraft:fancy_rose_gold_lamp"
+  }
+}

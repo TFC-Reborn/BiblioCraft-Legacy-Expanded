@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "bibliocraft:fancy_lantern",
+  "ingredients": [
+    {
+      "item": "bibliocraft:sterling_silver_lantern_core"
+    },
+    {
+      "item": "minecraft:white_candle"
+    },
+    {
+      "item": "tfc:lamp_glass"
+    }
+  ],
+  "result": {
+    "item": "bibliocraft:white_fancy_sterling_silver_lantern"
+  }
+}

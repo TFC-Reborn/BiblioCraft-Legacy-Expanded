@@ -31,9 +31,15 @@ public final class BCItemTagsProvider extends NonClearingItemTagsProvider {
         copy(BCTags.Blocks.FANCY_LAMPS, BCTags.Items.FANCY_LAMPS);
         copy(BCTags.Blocks.FANCY_LAMPS_GOLD, BCTags.Items.FANCY_LAMPS_GOLD);
         copy(BCTags.Blocks.FANCY_LAMPS_IRON, BCTags.Items.FANCY_LAMPS_IRON);
+        copy(BCTags.Blocks.FANCY_LAMPS_ROSE_GOLD, BCTags.Items.FANCY_LAMPS_ROSE_GOLD);
+        copy(BCTags.Blocks.FANCY_LAMPS_STERLING_SILVER, BCTags.Items.FANCY_LAMPS_STERLING_SILVER);
+        copy(BCTags.Blocks.FANCY_LAMPS_BRASS, BCTags.Items.FANCY_LAMPS_BRASS);
         copy(BCTags.Blocks.FANCY_LANTERNS, BCTags.Items.FANCY_LANTERNS);
         copy(BCTags.Blocks.FANCY_LANTERNS_GOLD, BCTags.Items.FANCY_LANTERNS_GOLD);
         copy(BCTags.Blocks.FANCY_LANTERNS_IRON, BCTags.Items.FANCY_LANTERNS_IRON);
+        copy(BCTags.Blocks.FANCY_LANTERNS_ROSE_GOLD, BCTags.Items.FANCY_LANTERNS_ROSE_GOLD);
+        copy(BCTags.Blocks.FANCY_LANTERNS_STERLING_SILVER, BCTags.Items.FANCY_LANTERNS_STERLING_SILVER);
+        copy(BCTags.Blocks.FANCY_LANTERNS_BRASS, BCTags.Items.FANCY_LANTERNS_BRASS);
         copy(BCTags.Blocks.PRINTING_TABLES, BCTags.Items.PRINTING_TABLES);
         copy(BCTags.Blocks.TYPEWRITERS, BCTags.Items.TYPEWRITERS);
         for (DyeColor color : DyeColor.values()) {

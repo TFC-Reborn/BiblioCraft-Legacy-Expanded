@@ -47,14 +47,26 @@ public class BCEnglishLanguageProvider extends LanguageProvider {
     protected void addTranslations() {
         add(BCBlocks.CLEAR_FANCY_GOLD_LAMP.get(), "Fancy Gold Lamp");
         add(BCBlocks.CLEAR_FANCY_IRON_LAMP.get(), "Fancy Iron Lamp");
+        add(BCBlocks.CLEAR_FANCY_ROSE_GOLD_LAMP.get(), "Fancy Rose Gold Lamp");
+        add(BCBlocks.CLEAR_FANCY_STERLING_SILVER_LAMP.get(), "Fancy Sterling Silver Lamp");
+        add(BCBlocks.CLEAR_FANCY_BRASS_LAMP.get(), "Fancy Brass Lamp");
         add(BCBlocks.CLEAR_FANCY_GOLD_LANTERN.get(), "Fancy Gold Lantern");
         add(BCBlocks.CLEAR_FANCY_IRON_LANTERN.get(), "Fancy Iron Lantern");
+        add(BCBlocks.CLEAR_FANCY_ROSE_GOLD_LANTERN.get(), "Fancy Rose Gold Lantern");
+        add(BCBlocks.CLEAR_FANCY_STERLING_SILVER_LANTERN.get(), "Fancy Sterling Silver Lantern");
+        add(BCBlocks.CLEAR_FANCY_BRASS_LANTERN.get(), "Fancy Brass Lantern");
         add(BCBlocks.CLEAR_TYPEWRITER.get(), "Typewriter");
         for (DyeColor color : DyeColor.values()) {
             addDefaultBlock(BCBlocks.FANCY_GOLD_LAMP.holder(color));
             addDefaultBlock(BCBlocks.FANCY_IRON_LAMP.holder(color));
+            addDefaultBlock(BCBlocks.FANCY_ROSE_GOLD_LAMP.holder(color));
+            addDefaultBlock(BCBlocks.FANCY_STERLING_SILVER_LAMP.holder(color));
+            addDefaultBlock(BCBlocks.FANCY_BRASS_LAMP.holder(color));
             addDefaultBlock(BCBlocks.FANCY_GOLD_LANTERN.holder(color));
             addDefaultBlock(BCBlocks.FANCY_IRON_LANTERN.holder(color));
+            addDefaultBlock(BCBlocks.FANCY_ROSE_GOLD_LANTERN.holder(color));
+            addDefaultBlock(BCBlocks.FANCY_STERLING_SILVER_LANTERN.holder(color));
+            addDefaultBlock(BCBlocks.FANCY_BRASS_LANTERN.holder(color));
             addDefaultBlock(BCBlocks.TYPEWRITER.holder(color));
         }
         addDefaultBlock(BCBlocks.SOUL_FANCY_GOLD_LANTERN);
@@ -81,6 +93,16 @@ public class BCEnglishLanguageProvider extends LanguageProvider {
         addDefaultItem(BCItems.STOCKROOM_CATALOG);
         addDefaultItem(BCItems.TAPE_MEASURE);
         addDefaultItem(BCItems.TAPE_REEL);
+        addDefaultItem(BCItems.GOLD_LAMP_ARM);
+        addDefaultItem(BCItems.IRON_LAMP_ARM);
+        addDefaultItem(BCItems.ROSE_GOLD_LAMP_ARM);
+        addDefaultItem(BCItems.STERLING_SILVER_LAMP_ARM);
+        addDefaultItem(BCItems.BRASS_LAMP_ARM);
+        addDefaultItem(BCItems.GOLD_LANTERN_CORE);
+        addDefaultItem(BCItems.IRON_LANTERN_CORE);
+        addDefaultItem(BCItems.ROSE_GOLD_LANTERN_CORE);
+        addDefaultItem(BCItems.STERLING_SILVER_LANTERN_CORE);
+        addDefaultItem(BCItems.BRASS_LANTERN_CORE);
         addDefaultItem(BCItems.TYPEWRITER_PAGE);
         addSubtitle("clock.chime", "Clock chimes");
         addSubtitle("clock.tick", "Clock ticks");
@@ -113,9 +135,15 @@ public class BCEnglishLanguageProvider extends LanguageProvider {
         addBlockTag(BCTags.Blocks.FANCY_LAMPS, "Fancy Lamps");
         addBlockTag(BCTags.Blocks.FANCY_LAMPS_GOLD, "Gold Fancy Lamps");
         addBlockTag(BCTags.Blocks.FANCY_LAMPS_IRON, "Iron Fancy Lamps");
+        addBlockTag(BCTags.Blocks.FANCY_LAMPS_ROSE_GOLD, "Rose Gold Fancy Lamps");
+        addBlockTag(BCTags.Blocks.FANCY_LAMPS_STERLING_SILVER, "Sterling Silver Fancy Lamps");
+        addBlockTag(BCTags.Blocks.FANCY_LAMPS_BRASS, "Brass Fancy Lamps");
         addBlockTag(BCTags.Blocks.FANCY_LANTERNS, "Fancy Lanterns");
         addBlockTag(BCTags.Blocks.FANCY_LANTERNS_GOLD, "Gold Fancy Lanterns");
         addBlockTag(BCTags.Blocks.FANCY_LANTERNS_IRON, "Iron Fancy Lanterns");
+        addBlockTag(BCTags.Blocks.FANCY_LANTERNS_ROSE_GOLD, "Rose Gold Fancy Lanterns");
+        addBlockTag(BCTags.Blocks.FANCY_LANTERNS_STERLING_SILVER, "Sterling Silver Fancy Lanterns");
+        addBlockTag(BCTags.Blocks.FANCY_LANTERNS_BRASS, "Brass Fancy Lanterns");
         addBlockTag(BCTags.Blocks.TYPEWRITERS, "Typewriters");
         addItemTag(BCTags.Items.BOOKCASES, "Bookcases");
         addItemTag(BCTags.Items.DISPLAY_CASES, "Display Cases");
@@ -135,9 +163,15 @@ public class BCEnglishLanguageProvider extends LanguageProvider {
         addItemTag(BCTags.Items.FANCY_LAMPS, "Fancy Lamps");
         addItemTag(BCTags.Items.FANCY_LAMPS_GOLD, "Gold Fancy Lamps");
         addItemTag(BCTags.Items.FANCY_LAMPS_IRON, "Iron Fancy Lamps");
+        addItemTag(BCTags.Items.FANCY_LAMPS_ROSE_GOLD, "Rose Gold Fancy Lamps");
+        addItemTag(BCTags.Items.FANCY_LAMPS_STERLING_SILVER, "Sterling Silver Fancy Lamps");
+        addItemTag(BCTags.Items.FANCY_LAMPS_BRASS, "Brass Fancy Lamps");
         addItemTag(BCTags.Items.FANCY_LANTERNS, "Fancy Lanterns");
         addItemTag(BCTags.Items.FANCY_LANTERNS_GOLD, "Gold Fancy Lanterns");
         addItemTag(BCTags.Items.FANCY_LANTERNS_IRON, "Iron Fancy Lanterns");
+        addItemTag(BCTags.Items.FANCY_LANTERNS_ROSE_GOLD, "Rose Gold Fancy Lanterns");
+        addItemTag(BCTags.Items.FANCY_LANTERNS_STERLING_SILVER, "Sterling Silver Fancy Lanterns");
+        addItemTag(BCTags.Items.FANCY_LANTERNS_BRASS, "Brass Fancy Lanterns");
         addItemTag(BCTags.Items.TYPEWRITERS, "Typewriters");
         addItemTag(BCTags.Items.BOOKCASE_BOOKS, "Books for Bookcases");
         addItemTag(BCTags.Items.COOKIE_JAR_COOKIES, "Cookies for Cookie Jars");

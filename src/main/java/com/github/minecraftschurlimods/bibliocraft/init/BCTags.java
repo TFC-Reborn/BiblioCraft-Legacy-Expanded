@@ -12,29 +12,35 @@ public interface BCTags
     interface Blocks
     {
         // @formatter:off
-        TagKey<Block> BOOKCASES               = tag("bookcases");
-        TagKey<Block> DISPLAY_CASES           = tag("display_cases");
-        TagKey<Block> FANCY_ARMOR_STANDS_WOOD = tag("fancy_armor_stands/wood");
-        TagKey<Block> FANCY_ARMOR_STANDS      = tag("fancy_armor_stands");
-        TagKey<Block> FANCY_CLOCKS            = tag("fancy_clocks");
-        TagKey<Block> FANCY_CRAFTERS          = tag("fancy_crafters");
-        TagKey<Block> FANCY_SIGNS             = tag("fancy_signs");
-        TagKey<Block> GRANDFATHER_CLOCKS      = tag("grandfather_clocks");
-        TagKey<Block> LABELS                  = tag("labels");
-        TagKey<Block> POTION_SHELVES          = tag("potion_shelves");
-        TagKey<Block> PRINTING_TABLES         = tag("printing_tables");
-        TagKey<Block> SEATS                   = tag("seats");
-        TagKey<Block> SEAT_BACKS              = tag("seat_backs");
-        TagKey<Block> SHELVES                 = tag("shelves");
-        TagKey<Block> TABLES                  = tag("tables");
-        TagKey<Block> TOOL_RACKS              = tag("tool_racks");
-        TagKey<Block> FANCY_LAMPS             = tag("fancy_lamps");
-        TagKey<Block> FANCY_LAMPS_GOLD        = tag("fancy_lamps/gold");
-        TagKey<Block> FANCY_LAMPS_IRON        = tag("fancy_lamps/iron");
-        TagKey<Block> FANCY_LANTERNS          = tag("fancy_lanterns");
-        TagKey<Block> FANCY_LANTERNS_GOLD     = tag("fancy_lanterns/gold");
-        TagKey<Block> FANCY_LANTERNS_IRON     = tag("fancy_lanterns/iron");
-        TagKey<Block> TYPEWRITERS             = tag("typewriters");
+        TagKey<Block> BOOKCASES                      = tag("bookcases");
+        TagKey<Block> DISPLAY_CASES                  = tag("display_cases");
+        TagKey<Block> FANCY_ARMOR_STANDS_WOOD        = tag("fancy_armor_stands/wood");
+        TagKey<Block> FANCY_ARMOR_STANDS             = tag("fancy_armor_stands");
+        TagKey<Block> FANCY_CLOCKS                   = tag("fancy_clocks");
+        TagKey<Block> FANCY_CRAFTERS                 = tag("fancy_crafters");
+        TagKey<Block> FANCY_SIGNS                    = tag("fancy_signs");
+        TagKey<Block> GRANDFATHER_CLOCKS             = tag("grandfather_clocks");
+        TagKey<Block> LABELS                         = tag("labels");
+        TagKey<Block> POTION_SHELVES                 = tag("potion_shelves");
+        TagKey<Block> PRINTING_TABLES                = tag("printing_tables");
+        TagKey<Block> SEATS                          = tag("seats");
+        TagKey<Block> SEAT_BACKS                     = tag("seat_backs");
+        TagKey<Block> SHELVES                        = tag("shelves");
+        TagKey<Block> TABLES                         = tag("tables");
+        TagKey<Block> TOOL_RACKS                     = tag("tool_racks");
+        TagKey<Block> FANCY_LAMPS                    = tag("fancy_lamps");
+        TagKey<Block> FANCY_LAMPS_GOLD               = tag("fancy_lamps/gold");
+        TagKey<Block> FANCY_LAMPS_IRON               = tag("fancy_lamps/iron");
+        TagKey<Block> FANCY_LAMPS_ROSE_GOLD          = tag("fancy_lamps/rose_gold");
+        TagKey<Block> FANCY_LAMPS_STERLING_SILVER    = tag("fancy_lamps/sterling_silver");
+        TagKey<Block> FANCY_LAMPS_BRASS              = tag("fancy_lamps/brass");
+        TagKey<Block> FANCY_LANTERNS                 = tag("fancy_lanterns");
+        TagKey<Block> FANCY_LANTERNS_GOLD            = tag("fancy_lanterns/gold");
+        TagKey<Block> FANCY_LANTERNS_IRON            = tag("fancy_lanterns/iron");
+        TagKey<Block> FANCY_LANTERNS_ROSE_GOLD       = tag("fancy_lanterns/rose_gold");
+        TagKey<Block> FANCY_LANTERNS_STERLING_SILVER = tag("fancy_lanterns/sterling_silver");
+        TagKey<Block> FANCY_LANTERNS_BRASS           = tag("fancy_lanterns/brass");
+        TagKey<Block> TYPEWRITERS                    = tag("typewriters");
         // @formatter:on
 
         /**
@@ -75,9 +81,15 @@ public interface BCTags
         TagKey<Item> FANCY_LAMPS             = tag("fancy_lamps");
         TagKey<Item> FANCY_LAMPS_GOLD        = tag("fancy_lamps/gold");
         TagKey<Item> FANCY_LAMPS_IRON        = tag("fancy_lamps/iron");
+        TagKey<Item> FANCY_LAMPS_ROSE_GOLD        = tag("fancy_lamps/rose_gold");
+        TagKey<Item> FANCY_LAMPS_STERLING_SILVER        = tag("fancy_lamps/sterling_silver");
+        TagKey<Item> FANCY_LAMPS_BRASS        = tag("fancy_lamps/brass");
         TagKey<Item> FANCY_LANTERNS          = tag("fancy_lanterns");
         TagKey<Item> FANCY_LANTERNS_GOLD     = tag("fancy_lanterns/gold");
         TagKey<Item> FANCY_LANTERNS_IRON     = tag("fancy_lanterns/iron");
+        TagKey<Item> FANCY_LANTERNS_ROSE_GOLD     = tag("fancy_lanterns/rose_gold");
+        TagKey<Item> FANCY_LANTERNS_STERLING_SILVER     = tag("fancy_lanterns/sterling_silver");
+        TagKey<Item> FANCY_LANTERNS_BRASS     = tag("fancy_lanterns/brass");
         TagKey<Item> TYPEWRITERS             = tag("typewriters");
         TagKey<Item> BOOKCASE_BOOKS          = tag("bookcase_books");
         TagKey<Item> COOKIE_JAR_COOKIES      = tag("cookie_jar_cookies");

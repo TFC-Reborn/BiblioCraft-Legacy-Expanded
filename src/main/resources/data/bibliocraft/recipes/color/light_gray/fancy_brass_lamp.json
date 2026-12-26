@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "bibliocraft:fancy_lamp",
+  "ingredients": [
+    {
+      "item": "bibliocraft:brass_lamp_arm"
+    },
+    {
+      "item": "minecraft:glowstone"
+    },
+    {
+      "tag": "c:dyed/light_gray"
+    }
+  ],
+  "result": {
+    "item": "bibliocraft:light_gray_fancy_brass_lamp"
+  }
+}

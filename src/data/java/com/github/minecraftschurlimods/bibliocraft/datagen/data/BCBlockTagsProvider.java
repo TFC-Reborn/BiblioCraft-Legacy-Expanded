@@ -25,9 +25,15 @@ public final class BCBlockTagsProvider extends NonClearingBlockTagsProvider {
         tag(BCTags.Blocks.FANCY_LAMPS).addTags(BCTags.Blocks.FANCY_LAMPS_GOLD, BCTags.Blocks.FANCY_LAMPS_IRON);
         DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_GOLD_LAMP.values(), tag(BCTags.Blocks.FANCY_LAMPS_GOLD).add(BCBlocks.CLEAR_FANCY_GOLD_LAMP.get()));
         DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_IRON_LAMP.values(), tag(BCTags.Blocks.FANCY_LAMPS_IRON).add(BCBlocks.CLEAR_FANCY_IRON_LAMP.get()));
-        tag(BCTags.Blocks.FANCY_LANTERNS).addTags(BCTags.Blocks.FANCY_LANTERNS_GOLD, BCTags.Blocks.FANCY_LANTERNS_IRON);
+        DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_ROSE_GOLD_LAMP.values(), tag(BCTags.Blocks.FANCY_LAMPS_ROSE_GOLD).add(BCBlocks.CLEAR_FANCY_ROSE_GOLD_LAMP.get()));
+        DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_STERLING_SILVER_LAMP.values(), tag(BCTags.Blocks.FANCY_LAMPS_STERLING_SILVER).add(BCBlocks.CLEAR_FANCY_STERLING_SILVER_LAMP.get()));
+        DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_BRASS_LAMP.values(), tag(BCTags.Blocks.FANCY_LAMPS_BRASS).add(BCBlocks.CLEAR_FANCY_BRASS_LAMP.get()));
+        tag(BCTags.Blocks.FANCY_LANTERNS).addTags(BCTags.Blocks.FANCY_LANTERNS_GOLD, BCTags.Blocks.FANCY_LANTERNS_IRON, BCTags.Blocks.FANCY_LANTERNS_ROSE_GOLD, BCTags.Blocks.FANCY_LANTERNS_STERLING_SILVER, BCTags.Blocks.FANCY_LANTERNS_BRASS);
         DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_GOLD_LANTERN.values(), tag(BCTags.Blocks.FANCY_LANTERNS_GOLD).add(BCBlocks.CLEAR_FANCY_GOLD_LANTERN.get()).addOptional(BCBlocks.SOUL_FANCY_GOLD_LANTERN.getId()));
         DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_IRON_LANTERN.values(), tag(BCTags.Blocks.FANCY_LANTERNS_IRON).add(BCBlocks.CLEAR_FANCY_IRON_LANTERN.get()).addOptional(BCBlocks.SOUL_FANCY_IRON_LANTERN.getId()));
+        DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_ROSE_GOLD_LANTERN.values(), tag(BCTags.Blocks.FANCY_LANTERNS_ROSE_GOLD).add(BCBlocks.CLEAR_FANCY_ROSE_GOLD_LANTERN.get()));
+        DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_STERLING_SILVER_LANTERN.values(), tag(BCTags.Blocks.FANCY_LANTERNS_STERLING_SILVER).add(BCBlocks.CLEAR_FANCY_STERLING_SILVER_LANTERN.get()));
+        DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.FANCY_BRASS_LANTERN.values(), tag(BCTags.Blocks.FANCY_LANTERNS_BRASS).add(BCBlocks.CLEAR_FANCY_BRASS_LANTERN.get()));
         tag(BCTags.Blocks.PRINTING_TABLES).add(BCBlocks.PRINTING_TABLE.get(), BCBlocks.IRON_PRINTING_TABLE.get());
         DatagenUtil.addAll(BuiltInRegistries.BLOCK, BCBlocks.TYPEWRITER.values(), tag(BCTags.Blocks.TYPEWRITERS).add(BCBlocks.CLEAR_TYPEWRITER.get()));
         tag(BlockTags.MINEABLE_WITH_AXE).addTags(BCTags.Blocks.BOOKCASES, BCTags.Blocks.DISPLAY_CASES, BCTags.Blocks.FANCY_ARMOR_STANDS_WOOD, BCTags.Blocks.FANCY_CLOCKS, BCTags.Blocks.FANCY_CRAFTERS, BCTags.Blocks.FANCY_SIGNS, BCTags.Blocks.GRANDFATHER_CLOCKS, BCTags.Blocks.LABELS, BCTags.Blocks.POTION_SHELVES, BCTags.Blocks.SEATS, BCTags.Blocks.SEAT_BACKS, BCTags.Blocks.SHELVES, BCTags.Blocks.TABLES, BCTags.Blocks.TOOL_RACKS).add(BCBlocks.DISC_RACK.get(), BCBlocks.WALL_DISC_RACK.get(), BCBlocks.PRINTING_TABLE.get());

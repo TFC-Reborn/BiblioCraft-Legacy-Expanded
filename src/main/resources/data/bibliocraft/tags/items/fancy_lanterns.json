@@ -1,6 +1,9 @@
 {
   "values": [
     "#bibliocraft:fancy_lanterns/gold",
-    "#bibliocraft:fancy_lanterns/iron"
+    "#bibliocraft:fancy_lanterns/iron",
+    "#bibliocraft:fancy_lanterns/rose_gold",
+    "#bibliocraft:fancy_lanterns/sterling_silver",
+    "#bibliocraft:fancy_lanterns/brass"
   ]
 }

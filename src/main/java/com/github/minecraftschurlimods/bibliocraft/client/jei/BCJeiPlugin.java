@@ -64,7 +64,9 @@ public final class BCJeiPlugin implements IModPlugin
     private static List<ColoredDeferredHolder<Item, ?>> getColoredDeferredHolders()
     {
         if (coloredDeferredHolders == null)
-            coloredDeferredHolders = List.of(BCItems.FANCY_GOLD_LAMP, BCItems.FANCY_IRON_LAMP, BCItems.FANCY_GOLD_LANTERN, BCItems.FANCY_IRON_LANTERN);
+            coloredDeferredHolders = List.of(BCItems.FANCY_GOLD_LAMP, BCItems.FANCY_IRON_LAMP, BCItems.FANCY_ROSE_GOLD_LAMP, BCItems.FANCY_STERLING_SILVER_LAMP,
+                    BCItems.FANCY_BRASS_LAMP, BCItems.FANCY_GOLD_LANTERN, BCItems.FANCY_IRON_LANTERN, BCItems.FANCY_ROSE_GOLD_LANTERN,
+                    BCItems.FANCY_STERLING_SILVER_LANTERN, BCItems.FANCY_BRASS_LANTERN);
         return coloredDeferredHolders;
     }
     private static List<ColoredWoodTypeDeferredHolder<Item, ?>> getColoredWoodTypeDeferredHolders()

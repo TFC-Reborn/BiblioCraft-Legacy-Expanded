@@ -26,14 +26,26 @@ public class BCItemModelProvider extends ItemModelProvider {
         basicItem(BCItems.TAPE_REEL.get());
         basicItem(BCItems.GOLD_LAMP_ARM.get());
         basicItem(BCItems.IRON_LAMP_ARM.get());
+        basicItem(BCItems.ROSE_GOLD_LAMP_ARM.get());
+        basicItem(BCItems.STERLING_SILVER_LAMP_ARM.get());
+        basicItem(BCItems.BRASS_LAMP_ARM.get());
         basicItem(BCItems.GOLD_LANTERN_CORE.get());
         basicItem(BCItems.IRON_LANTERN_CORE.get());
+        basicItem(BCItems.ROSE_GOLD_LANTERN_CORE.get());
+        basicItem(BCItems.STERLING_SILVER_LANTERN_CORE.get());
+        basicItem(BCItems.BRASS_LANTERN_CORE.get());
         basicItem(BCItems.TYPEWRITER_PAGE.get());
         // @formatter:off
         withExistingParent("fancy_gold_lamp",         modLoc("block/fancy_gold_lamp_standing"));
         withExistingParent("fancy_iron_lamp",         modLoc("block/fancy_iron_lamp_standing"));
+        withExistingParent("fancy_rose_gold_lamp",         modLoc("block/fancy_rose_gold_lamp_standing"));
+        withExistingParent("fancy_sterling_silver_lamp",         modLoc("block/fancy_sterling_silver_lamp_standing"));
+        withExistingParent("fancy_brass_lamp",         modLoc("block/fancy_brass_lamp_standing"));
         withExistingParent("fancy_gold_lantern",      modLoc("block/fancy_gold_lantern_standing"));
         withExistingParent("fancy_iron_lantern",      modLoc("block/fancy_iron_lantern_standing"));
+        withExistingParent("fancy_rose_gold_lantern",      modLoc("block/fancy_rose_gold_lantern_standing"));
+        withExistingParent("fancy_sterling_silver_lantern",      modLoc("block/fancy_sterling_silver_lantern_standing"));
+        withExistingParent("fancy_brass_lantern",      modLoc("block/fancy_brass_lantern_standing"));
         withExistingParent("soul_fancy_gold_lantern", modLoc("block/soul_fancy_gold_lantern_standing"));
         withExistingParent("soul_fancy_iron_lantern", modLoc("block/soul_fancy_iron_lantern_standing"));
         withExistingParent("typewriter",              modLoc("block/typewriter_0"));
@@ -41,8 +53,14 @@ public class BCItemModelProvider extends ItemModelProvider {
             String name = color.getSerializedName();
             withExistingParent(name + "_fancy_gold_lamp",    modLoc("block/color/" + name + "/fancy_gold_lamp_standing"));
             withExistingParent(name + "_fancy_iron_lamp",    modLoc("block/color/" + name + "/fancy_iron_lamp_standing"));
+            withExistingParent(name + "_fancy_rose_gold_lamp",    modLoc("block/color/" + name + "/fancy_rose_gold_lamp_standing"));
+            withExistingParent(name + "_fancy_sterling_silver_lamp",    modLoc("block/color/" + name + "/fancy_sterling_silver_lamp_standing"));
+            withExistingParent(name + "_fancy_brass_lamp",    modLoc("block/color/" + name + "/fancy_brass_lamp_standing"));
             withExistingParent(name + "_fancy_gold_lantern", modLoc("block/color/" + name + "/fancy_gold_lantern_standing"));
             withExistingParent(name + "_fancy_iron_lantern", modLoc("block/color/" + name + "/fancy_iron_lantern_standing"));
+            withExistingParent(name + "_fancy_rose_gold_lantern", modLoc("block/color/" + name + "/fancy_rose_gold_lantern_standing"));
+            withExistingParent(name + "_fancy_sterling_silver_lantern", modLoc("block/color/" + name + "/fancy_sterling_silver_lantern_standing"));
+            withExistingParent(name + "_fancy_brass_lantern", modLoc("block/color/" + name + "/fancy_brass_lantern_standing"));
             withExistingParent(name + "_typewriter",         modLoc("block/color/" + name + "/typewriter_0"));
         }
         withExistingParent("cookie_jar",             modLoc("block/cookie_jar"));

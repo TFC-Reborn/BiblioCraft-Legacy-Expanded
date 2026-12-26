@@ -31,6 +31,18 @@ public class BCBlockStateProvider extends BlockStateProvider {
         for (DyeColor color : DyeColor.values()) {
             DatagenUtil.fancyLampModel(this, BCBlocks.FANCY_IRON_LAMP.holder(color), "block/color/" + color.getSerializedName() + "/", "iron", DatagenUtil.GLASS_TEXTURES.get(color));
         }
+        DatagenUtil.fancyLampModel(this, BCBlocks.CLEAR_FANCY_ROSE_GOLD_LAMP, "block/", "rose_gold", mcLoc("block/glass"));
+        for (DyeColor color : DyeColor.values()) {
+            DatagenUtil.fancyLampModel(this, BCBlocks.FANCY_ROSE_GOLD_LAMP.holder(color), "block/color/" + color.getSerializedName() + "/", "rose_gold", DatagenUtil.GLASS_TEXTURES.get(color));
+        }
+        DatagenUtil.fancyLampModel(this, BCBlocks.CLEAR_FANCY_STERLING_SILVER_LAMP, "block/", "sterling_silver", mcLoc("block/glass"));
+        for (DyeColor color : DyeColor.values()) {
+            DatagenUtil.fancyLampModel(this, BCBlocks.FANCY_STERLING_SILVER_LAMP.holder(color), "block/color/" + color.getSerializedName() + "/", "sterling_silver", DatagenUtil.GLASS_TEXTURES.get(color));
+        }
+        DatagenUtil.fancyLampModel(this, BCBlocks.CLEAR_FANCY_BRASS_LAMP, "block/", "brass", mcLoc("block/glass"));
+        for (DyeColor color : DyeColor.values()) {
+            DatagenUtil.fancyLampModel(this, BCBlocks.FANCY_BRASS_LAMP.holder(color), "block/color/" + color.getSerializedName() + "/", "brass", DatagenUtil.GLASS_TEXTURES.get(color));
+        }
         DatagenUtil.fancyLanternModel(this, BCBlocks.CLEAR_FANCY_GOLD_LANTERN, "block/", "gold", mcLoc("block/candle_lit"));
         for (DyeColor color : DyeColor.values()) {
             DatagenUtil.fancyLanternModel(this, BCBlocks.FANCY_GOLD_LANTERN.holder(color), "block/color/" + color.getSerializedName() + "/", "gold", DatagenUtil.CANDLE_TEXTURES.get(color));
@@ -39,6 +51,18 @@ public class BCBlockStateProvider extends BlockStateProvider {
         DatagenUtil.fancyLanternModel(this, BCBlocks.CLEAR_FANCY_IRON_LANTERN, "block/", "iron", mcLoc("block/candle_lit"));
         for (DyeColor color : DyeColor.values()) {
             DatagenUtil.fancyLanternModel(this, BCBlocks.FANCY_IRON_LANTERN.holder(color), "block/color/" + color.getSerializedName() + "/", "iron", DatagenUtil.CANDLE_TEXTURES.get(color));
+        }
+        DatagenUtil.fancyLanternModel(this, BCBlocks.CLEAR_FANCY_ROSE_GOLD_LANTERN, "block/", "rose_gold", mcLoc("block/candle_lit"));
+        for (DyeColor color : DyeColor.values()) {
+            DatagenUtil.fancyLanternModel(this, BCBlocks.FANCY_ROSE_GOLD_LANTERN.holder(color), "block/color/" + color.getSerializedName() + "/", "rose_gold", DatagenUtil.CANDLE_TEXTURES.get(color));
+        }
+        DatagenUtil.fancyLanternModel(this, BCBlocks.CLEAR_FANCY_STERLING_SILVER_LANTERN, "block/", "sterling_silver", mcLoc("block/candle_lit"));
+        for (DyeColor color : DyeColor.values()) {
+            DatagenUtil.fancyLanternModel(this, BCBlocks.FANCY_STERLING_SILVER_LANTERN.holder(color), "block/color/" + color.getSerializedName() + "/", "sterling_silver", DatagenUtil.CANDLE_TEXTURES.get(color));
+        }
+        DatagenUtil.fancyLanternModel(this, BCBlocks.CLEAR_FANCY_BRASS_LANTERN, "block/", "brass", mcLoc("block/candle_lit"));
+        for (DyeColor color : DyeColor.values()) {
+            DatagenUtil.fancyLanternModel(this, BCBlocks.FANCY_BRASS_LANTERN.holder(color), "block/color/" + color.getSerializedName() + "/", "brass", DatagenUtil.CANDLE_TEXTURES.get(color));
         }
         DatagenUtil.fancyLanternModel(this, BCBlocks.SOUL_FANCY_IRON_LANTERN, "block/soul_", "iron", BCUtil.modLoc("buzzier_bees", "block/soul_candle_lit"));
         DatagenUtil.horizontalBlockModel(this, BCBlocks.CLEAR_TYPEWRITER, state -> models()

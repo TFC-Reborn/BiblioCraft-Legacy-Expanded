@@ -1,0 +1,6 @@
+{
+  "parent": "bibliocraft:block/template/fancy_lantern/standing",
+  "textures": {
+    "metal": "tfc:block/metal/block/sterling_silver"
+  }
+}
